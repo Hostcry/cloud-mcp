@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hostcry-cloud",
+  "displayName": "HostCry Cloud",
+  "version": "1.0.0",
+  "description": "Deploy GitHub repositories to HostCry Cloud and manage live projects, logs, and environment variables.",
+  "logo": "assets/logo.png",
+  "author": { "name": "Hostcry", "url": "https://cloud.hostcry.com" },
+  "keywords": ["hostcry", "deploy", "hosting"],
+  "suggestedPrompts": [
+    "Deploy this GitHub repo to HostCry Cloud",
+    "Why did my HostCry deploy fail?",
+    "Set the missing environment variables and redeploy",
+    "Roll this HostCry project back to the last good release",
+    "Show the preview URL for this pull request",
+    "Restart my HostCry project and confirm it is live"
+  ]
+}

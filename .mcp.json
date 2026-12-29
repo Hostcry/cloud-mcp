@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hostcry": {
+      "type": "http",
+      "url": "https://cloud.hostcry.com/mcp"
+    }
+  }
+}

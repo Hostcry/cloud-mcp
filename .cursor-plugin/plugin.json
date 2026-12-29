@@ -1,0 +1,12 @@
+{
+  "name": "hostcry-cloud",
+  "displayName": "HostCry Cloud",
+  "version": "1.0.0",
+  "description": "Deploy GitHub repos to HostCry Cloud and manage live projects from your agent.",
+  "author": { "name": "HostCry", "email": "hello@hostcry.com" },
+  "homepage": "https://cloud.hostcry.com/docs/mcp",
+  "repository": "https://github.com/Hostcry/cloud-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["hostcry", "deploy", "hosting", "mcp", "cloud"]
+}

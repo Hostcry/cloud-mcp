@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Hostcry/cloud-mcp",
+  "title": "HostCry Cloud",
+  "description": "Deploy GitHub repos to HostCry Cloud and manage live projects.",
+  "repository": {
+    "url": "https://github.com/Hostcry/cloud-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cloud.hostcry.com/mcp"
+    }
+  ]
+}

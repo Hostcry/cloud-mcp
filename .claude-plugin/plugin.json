@@ -1,0 +1,8 @@
+{
+  "name": "hostcry-cloud",
+  "displayName": "HostCry Cloud",
+  "version": "1.0.0",
+  "description": "Deploy GitHub repos to HostCry Cloud and manage live projects from Claude.",
+  "author": { "name": "Hostcry", "url": "https://cloud.hostcry.com" },
+  "license": "MIT"
+}
