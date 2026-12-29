@@ -10,9 +10,6 @@
   "suggestedPrompts": [
     "Deploy this GitHub repo to HostCry Cloud",
     "Why did my HostCry deploy fail?",
-    "Set the missing environment variables and redeploy",
-    "Roll this HostCry project back to the last good release",
-    "Show the preview URL for this pull request",
-    "Restart my HostCry project and confirm it is live"
+    "Set the missing environment variables and redeploy"
   ]
 }
